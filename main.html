@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fluorescent Secondary School - Quiz Competition 2024</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", "Segoe UI", Arial, sans-serif;
+    }
+
+    body {
+      background: url("school.png") no-repeat center center/cover;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    /* Navbar */
+    nav {
+      width: 100%;
+      background: rgba(10, 42, 102, 0.95);
+      padding: 12px 50px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: fixed;
+      top: 0;
+      left: 0;
+      z-index: 1000;
+    }
+
+    nav .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    nav .logo img {
+      width: 40px;
+    }
+
+    nav .logo h3 {
+      color: #fff;
+      font-size: 1.2rem;
+      font-weight: 600;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #fff;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #b3c7f7;
+    }
+
+    /* Main content */
+    .overlay {
+      background: rgba(210, 230, 255, 0.85); /* Light blue tint with transparency */
+      padding: 50px;
+      border-radius: 20px;
+      max-width: 750px;
+      width: 90%;
+      text-align: center;
+      margin-top: 120px; /* space for navbar */
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    }
+
+    .overlay .logo img {
+      width: 110px;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      color: #0a2a66;
+      font-size: 2.4rem;
+      font-weight: 800;
+    }
+
+    h2 {
+      color: #222;
+      font-size: 1.4rem;
+      font-weight: 500;
+      margin: 15px 0 35px;
+    }
+
+    .features {
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      margin-bottom: 40px;
+      flex-wrap: wrap;
+    }
+
+    .feature-box {
+      flex: 1;
+      min-width: 220px;
+      padding: 25px 20px;
+      background: rgba(190, 220, 255, 0.85); /* A bit stronger blue tint w/ transparency */
+      border-radius: 18px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      transition: transform 0.25s ease, background 0.3s ease;
+    }
+
+    .feature-box:hover {
+      transform: translateY(-6px);
+      background: rgba(170, 210, 255, 0.9);
+    }
+
+    .feature-box h3 {
+      color: #0a2a66;
+      margin-bottom: 12px;
+      font-size: 1.3rem;
+      font-weight: 700;
+    }
+
+    .feature-box p {
+      color: #333;
+      font-size: 1rem;
+      line-height: 1.4;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 14px 28px;
+      background: #0a2a66;
+      color: #fff;
+      font-size: 1.1rem;
+      font-weight: 600;
+      border-radius: 10px;
+      text-decoration: none;
+      transition: all 0.3s ease;
+      box-shadow: 0 6px 14px rgba(0, 0, 0, 0.2);
+    }
+
+    .btn:hover {
+      background: #083070;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav>
+    <div class="logo">
+      <img src="logo.png" alt="School Logo">
+      <h3>Fluorescent Secondary</h3>
+    </div>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Events</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+
+  
+  <div class="overlay">
+    <div class="logo">
+      <img src="logo.png" alt="School Logo">
+    </div>
+    <h1>Fluorescent Secondary School</h1>
+    <h2>Quiz Competition 2024</h2>
+
+    <div class="features">
+      <div class="feature-box">
+        <h3>🏆 Inter-House Quiz</h3>
+        <p>Engage in a thrilling quiz battle between school houses.</p>
+      </div>
+      <div class="feature-box">
+        <h3>📚 Grades 8, 9 & 10</h3>
+        <p>Special competition designed for senior classes.</p>
+      </div>
+    </div>
+
+    <a href="page2.html" class="btn">Start Quiz</a>
+  </div>
+</body>
+</html>
